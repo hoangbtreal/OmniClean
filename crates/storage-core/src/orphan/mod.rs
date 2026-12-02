@@ -52,6 +52,9 @@ pub struct OrphanFile {
     pub platform: ScanPlatform,
 }
 
+/// Versioned candidate wrapper that carries WP1 evidence without changing `OrphanFile`.
+pub type OrphanFileCandidate = crate::candidate::CandidateRecord<OrphanFile>;
+
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct OrphanScanOpts {
     pub root_path: String,

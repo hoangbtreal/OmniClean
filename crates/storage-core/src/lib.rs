@@ -6,6 +6,7 @@
 pub mod action;
 pub mod appdata;
 pub mod browser;
+pub mod candidate;
 pub mod db;
 pub mod dedupe;
 pub mod dedupe_cross;
@@ -30,6 +31,10 @@ pub use browser::{
     browser_make_plan, browser_running, browser_scan, BrowserDirInfo, BrowserError, BrowserFamily,
     BrowserInfo, BrowserPaths, BrowserProfileInfo, BrowserSelection, CleanMode, SystemBrowserPaths,
     TestBrowserPaths,
+};
+pub use candidate::{
+    CandidateBlockReason, CandidateContentKind, CandidateDisposition, CandidateEvidence,
+    CandidateEvidenceError, CandidateRecord, CandidateRepositoryState,
 };
 pub use db::{open_global, GlobalDb, VolumeRecord};
 pub use delta::{apply_delta_batch, DeltaBatch, DeltaError, DeltaStats};

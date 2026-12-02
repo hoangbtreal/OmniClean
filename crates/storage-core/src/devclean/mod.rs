@@ -51,6 +51,9 @@ pub struct DevArtifact {
     pub has_release_artifacts: bool,
 }
 
+/// Versioned candidate wrapper that carries WP1 evidence without changing `DevArtifact`.
+pub type DevArtifactCandidate = crate::candidate::CandidateRecord<DevArtifact>;
+
 fn default_artifact_level() -> u8 {
     2
 }
