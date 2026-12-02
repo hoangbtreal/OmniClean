@@ -1,0 +1,10 @@
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+disallowed-methods = [
+  { path = "std::fs::remove_file", reason = "Chi module quarantine duoc xoa tep" },
+  { path = "std::fs::remove_dir", reason = "Chi module quarantine duoc xoa tep" },
+  { path = "std::fs::remove_dir_all", reason = "Chi module quarantine duoc xoa tep" },
+  { path = "ntfs_reader::NtfsFile::open_stream", reason = "Cam doc noi dung tep tu o tho (S02-AC-05)" },
+]
+

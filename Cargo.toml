@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+    "src-tauri",
+    "crates/storage-core",
+    "crates/elevated-helper",
+    "xtask",
+]
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+dbg_macro = "deny"
+

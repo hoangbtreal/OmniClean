@@ -1,0 +1,27 @@
+# Dependencies and generated build outputs
+node_modules/
+dist/
+target/
+src-tauri/target/
+src-tauri/gen/
+bench-out/
+
+# Local ThinkRail IPC, evidence, and handoff metadata
+.thinkrail/context/
+
+# Local binaries, logs, and machine-specific files
+*.exe
+*.dll
+*.pdb
+*.log
+.DS_Store
+Thumbs.db
+
+# Local credentials and license material; never stage these automatically
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+license.dtl
+**/license.dtl

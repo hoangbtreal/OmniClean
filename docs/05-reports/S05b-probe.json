@@ -1,0 +1,70 @@
+﻿{
+    "timestamp":  "2026-11-19T15:47:12.6559978+07:00",
+    "machine_label":  "pc-chinh",
+    "os":  "Microsoft Windows 11 Home Single Language",
+    "volumes":  [
+                    {
+                        "volume_key":  "C:",
+                        "root_path":  "C:\\",
+                        "drive_type_raw":  3,
+                        "drive_type":  "fixed",
+                        "label":  "OS",
+                        "file_system":  "NTFS",
+                        "serial_raw":  3839176136,
+                        "serial_hex":  "E4D5-2DC8",
+                        "total_gb":  357.315,
+                        "free_gb":  72.304,
+                        "index_db_exists":  true,
+                        "index_db_path":  "C:\\Users\\DELL\\AppData\\Local\\MyOffice\\myoffice.db"
+                    },
+                    {
+                        "volume_key":  "D:",
+                        "root_path":  "D:\\",
+                        "drive_type_raw":  3,
+                        "drive_type":  "fixed",
+                        "label":  "New Volume",
+                        "file_system":  "NTFS",
+                        "serial_raw":  648714882,
+                        "serial_hex":  "26AA-9A82",
+                        "total_gb":  379.267,
+                        "free_gb":  166.441,
+                        "index_db_exists":  false,
+                        "index_db_path":  null
+                    },
+                    {
+                        "volume_key":  "E:",
+                        "root_path":  "E:\\",
+                        "drive_type_raw":  3,
+                        "drive_type":  "fixed",
+                        "label":  "Luu_tru",
+                        "file_system":  "NTFS",
+                        "serial_raw":  441900107,
+                        "serial_hex":  "1A56-DC4B",
+                        "total_gb":  97.655,
+                        "free_gb":  10.184,
+                        "index_db_exists":  true,
+                        "index_db_path":  "C:\\Users\\DELL\\AppData\\Local\\MyOffice\\myoffice.db"
+                    },
+                    {
+                        "volume_key":  "F:",
+                        "root_path":  "F:\\",
+                        "drive_type_raw":  3,
+                        "drive_type":  "fixed",
+                        "label":  "ERP",
+                        "file_system":  "NTFS",
+                        "serial_raw":  2431926838,
+                        "serial_hex":  "90F4-4236",
+                        "total_gb":  97.656,
+                        "free_gb":  85.521,
+                        "index_db_exists":  true,
+                        "index_db_path":  "C:\\Users\\DELL\\AppData\\Local\\MyOffice\\myoffice.db"
+                    }
+                ],
+    "summary":  {
+                    "total_drives":  4,
+                    "fixed_drives":  4,
+                    "removable_drives":  0,
+                    "remote_drives":  0,
+                    "indexed_drives":  3
+                }
+}

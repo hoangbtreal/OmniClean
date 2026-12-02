@@ -1,0 +1,407 @@
+[
+  {
+    "app_id": "google_chrome",
+    "name": "Google Chrome",
+    "name_patterns": [
+      "google chrome",
+      "chrome"
+    ],
+    "publisher_patterns": [
+      "google"
+    ],
+    "local_appdata_paths": [
+      "Google\\Chrome\\User Data"
+    ],
+    "roaming_appdata_paths": [],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Default\\Cache",
+      "Default\\Code Cache",
+      "Default\\GPUCache",
+      "ShaderCache",
+      "GrShaderCache"
+    ],
+    "log_relative_subpaths": [
+      "Crashpad\\reports",
+      "Default\\Crashpad"
+    ],
+    "user_data_subpaths": [
+      "Default\\Bookmarks",
+      "Default\\History",
+      "Default\\Sessions"
+    ]
+  },
+  {
+    "app_id": "ms_edge",
+    "name": "Microsoft Edge",
+    "name_patterns": [
+      "microsoft edge",
+      "edge"
+    ],
+    "publisher_patterns": [
+      "microsoft"
+    ],
+    "local_appdata_paths": [
+      "Microsoft\\Edge\\User Data"
+    ],
+    "roaming_appdata_paths": [],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Default\\Cache",
+      "Default\\Code Cache",
+      "Default\\GPUCache",
+      "ShaderCache"
+    ],
+    "log_relative_subpaths": [
+      "Crashpad\\reports"
+    ],
+    "user_data_subpaths": [
+      "Default\\Bookmarks",
+      "Default\\History"
+    ]
+  },
+  {
+    "app_id": "brave_browser",
+    "name": "Brave Browser",
+    "name_patterns": [
+      "brave",
+      "brave browser"
+    ],
+    "publisher_patterns": [
+      "brave software"
+    ],
+    "local_appdata_paths": [
+      "BraveSoftware\\Brave-Browser\\User Data"
+    ],
+    "roaming_appdata_paths": [],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Default\\Cache",
+      "Default\\Code Cache",
+      "Default\\GPUCache"
+    ],
+    "log_relative_subpaths": [
+      "Crashpad\\reports"
+    ],
+    "user_data_subpaths": [
+      "Default\\Bookmarks"
+    ]
+  },
+  {
+    "app_id": "mozilla_firefox",
+    "name": "Mozilla Firefox",
+    "name_patterns": [
+      "mozilla firefox",
+      "firefox"
+    ],
+    "publisher_patterns": [
+      "mozilla"
+    ],
+    "local_appdata_paths": [
+      "Mozilla\\Firefox\\Profiles"
+    ],
+    "roaming_appdata_paths": [
+      "Mozilla\\Firefox\\Profiles"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "cache2\\entries",
+      "startupCache"
+    ],
+    "log_relative_subpaths": [
+      "Crash Reports"
+    ],
+    "user_data_subpaths": [
+      "places.sqlite",
+      "key4.db"
+    ]
+  },
+  {
+    "app_id": "vscode",
+    "name": "Visual Studio Code",
+    "name_patterns": [
+      "visual studio code",
+      "vscode",
+      "code"
+    ],
+    "publisher_patterns": [
+      "microsoft"
+    ],
+    "local_appdata_paths": [
+      "Programs\\Microsoft VS Code"
+    ],
+    "roaming_appdata_paths": [
+      "Code"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Cache",
+      "CachedData",
+      "CachedExtensions",
+      "GPUCache"
+    ],
+    "log_relative_subpaths": [
+      "logs"
+    ],
+    "user_data_subpaths": [
+      "User\\settings.json",
+      "User\\keybindings.json",
+      "Backups"
+    ]
+  },
+  {
+    "app_id": "docker_desktop",
+    "name": "Docker Desktop",
+    "name_patterns": [
+      "docker desktop",
+      "docker"
+    ],
+    "publisher_patterns": [
+      "docker"
+    ],
+    "local_appdata_paths": [
+      "Docker\\wsl"
+    ],
+    "roaming_appdata_paths": [
+      "Docker",
+      "Docker Desktop"
+    ],
+    "programdata_paths": [
+      "DockerDesktop"
+    ],
+    "cache_relative_subpaths": [
+      "log",
+      "tmp"
+    ],
+    "log_relative_subpaths": [
+      "log"
+    ],
+    "user_data_subpaths": [
+      "wsl\\data"
+    ]
+  },
+  {
+    "app_id": "discord",
+    "name": "Discord",
+    "name_patterns": [
+      "discord"
+    ],
+    "publisher_patterns": [
+      "discord"
+    ],
+    "local_appdata_paths": [
+      "Discord"
+    ],
+    "roaming_appdata_paths": [
+      "discord"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Cache",
+      "Code Cache",
+      "GPUCache"
+    ],
+    "log_relative_subpaths": [
+      "Crashpad\\reports"
+    ],
+    "user_data_subpaths": [
+      "settings.json"
+    ]
+  },
+  {
+    "app_id": "spotify",
+    "name": "Spotify",
+    "name_patterns": [
+      "spotify"
+    ],
+    "publisher_patterns": [
+      "spotify"
+    ],
+    "local_appdata_paths": [
+      "Spotify\\Data",
+      "Spotify\\Storage",
+      "Spotify\\Browser\\Cache"
+    ],
+    "roaming_appdata_paths": [
+      "Spotify"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Data",
+      "Storage",
+      "Browser\\Cache"
+    ],
+    "log_relative_subpaths": [
+      "Crashpad"
+    ],
+    "user_data_subpaths": [
+      "prefs"
+    ]
+  },
+  {
+    "app_id": "telegram",
+    "name": "Telegram Desktop",
+    "name_patterns": [
+      "telegram",
+      "telegram desktop"
+    ],
+    "publisher_patterns": [
+      "telegram"
+    ],
+    "local_appdata_paths": [],
+    "roaming_appdata_paths": [
+      "Telegram Desktop"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "tdata\\user_data\\cache"
+    ],
+    "log_relative_subpaths": [
+      "tdata\\dumps"
+    ],
+    "user_data_subpaths": [
+      "tdata"
+    ]
+  },
+  {
+    "app_id": "zalo",
+    "name": "Zalo PC",
+    "name_patterns": [
+      "zalo",
+      "zalopc"
+    ],
+    "publisher_patterns": [
+      "vng"
+    ],
+    "local_appdata_paths": [
+      "Programs\\Zalo"
+    ],
+    "roaming_appdata_paths": [
+      "ZaloPC",
+      "ZaloData"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Cache",
+      "temp"
+    ],
+    "log_relative_subpaths": [
+      "logs"
+    ],
+    "user_data_subpaths": []
+  },
+  {
+    "app_id": "steam",
+    "name": "Valve Steam",
+    "name_patterns": [
+      "steam"
+    ],
+    "publisher_patterns": [
+      "valve"
+    ],
+    "local_appdata_paths": [
+      "Steam"
+    ],
+    "roaming_appdata_paths": [],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "htmlcache",
+      "appcache",
+      "depotcache"
+    ],
+    "log_relative_subpaths": [
+      "dumps",
+      "logs"
+    ],
+    "user_data_subpaths": [
+      "userdata",
+      "steamapps"
+    ]
+  },
+  {
+    "app_id": "postman",
+    "name": "Postman",
+    "name_patterns": [
+      "postman"
+    ],
+    "publisher_patterns": [
+      "postman"
+    ],
+    "local_appdata_paths": [
+      "Postman"
+    ],
+    "roaming_appdata_paths": [
+      "Postman"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Cache",
+      "GPUCache",
+      "Partitions"
+    ],
+    "log_relative_subpaths": [
+      "logs"
+    ],
+    "user_data_subpaths": []
+  },
+  {
+    "app_id": "slack",
+    "name": "Slack",
+    "name_patterns": [
+      "slack"
+    ],
+    "publisher_patterns": [
+      "slack"
+    ],
+    "local_appdata_paths": [
+      "slack"
+    ],
+    "roaming_appdata_paths": [
+      "Slack"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "Cache",
+      "Service Worker\\CacheStorage"
+    ],
+    "log_relative_subpaths": [
+      "logs"
+    ],
+    "user_data_subpaths": []
+  },
+  {
+    "app_id": "jetbrains",
+    "name": "JetBrains IDEs",
+    "name_patterns": [
+      "intellij",
+      "pycharm",
+      "webstorm",
+      "clion",
+      "goland",
+      "rider",
+      "datagrip",
+      "android studio"
+    ],
+    "publisher_patterns": [
+      "jetbrains"
+    ],
+    "local_appdata_paths": [
+      "JetBrains"
+    ],
+    "roaming_appdata_paths": [
+      "JetBrains"
+    ],
+    "programdata_paths": [],
+    "cache_relative_subpaths": [
+      "caches",
+      "compiler",
+      "index"
+    ],
+    "log_relative_subpaths": [
+      "log"
+    ],
+    "user_data_subpaths": [
+      "options"
+    ]
+  }
+]

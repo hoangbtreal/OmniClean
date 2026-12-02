@@ -1,0 +1,283 @@
+[
+  {
+    "id": "rule.win.temp_user",
+    "name": "Tệp tạm người dùng (User Temp)",
+    "description": "Tệp tin sinh ra từ các tiến trình của người dùng, an toàn để dọn dẹp thường xuyên.",
+    "category": "SYSTEM_TEMP",
+    "ecosystem": null,
+    "patterns": [
+      "%TEMP%\\*",
+      "%LOCALAPPDATA%\\Temp\\*"
+    ],
+    "exclusions": [
+      "*.lock"
+    ],
+    "default_risk": "SAFE",
+    "safety_score": 95,
+    "min_age_days": 0,
+    "recreate_command": null,
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.win.temp_system",
+    "name": "Tệp tạm hệ thống (Windows Temp)",
+    "description": "Tệp tạm thời của các dịch vụ hệ thống Windows.",
+    "category": "SYSTEM_TEMP",
+    "ecosystem": null,
+    "patterns": [
+      "%WINDIR%\\Temp\\*"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 90,
+    "min_age_days": 1,
+    "recreate_command": null,
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.win.crash_dumps",
+    "name": "Bản ghi sự cố (Crash Dumps & WER)",
+    "description": "Tệp kết xuất bộ nhớ khi ứng dụng hoặc hệ thống bị lỗi đột ngột.",
+    "category": "CRASH_DUMPS",
+    "ecosystem": null,
+    "patterns": [
+      "%LOCALAPPDATA%\\CrashDumps\\*",
+      "%LOCALAPPDATA%\\Microsoft\\Windows\\WER\\ReportArchive\\*",
+      "%LOCALAPPDATA%\\Microsoft\\Windows\\WER\\ReportQueue\\*"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 95,
+    "min_age_days": 0,
+    "recreate_command": null,
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.win.thumbcache",
+    "name": "Bộ nhớ đệm hình thu nhỏ (Thumbnails)",
+    "description": "Cache biểu tượng và thumbnail xem trước của Windows File Explorer.",
+    "category": "SYSTEM_CACHE",
+    "ecosystem": null,
+    "patterns": [
+      "%LOCALAPPDATA%\\Microsoft\\Windows\\Explorer\\thumbcache_*.db"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 92,
+    "min_age_days": 0,
+    "recreate_command": "Windows Explorer tự động tạo lại khi duyệt thư mục",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.win.delivery_optimization",
+    "name": "Bộ đệm tối ưu hóa phân phối (Delivery Optimization)",
+    "description": "Tệp tải về tạm thời của Windows Update chia sẻ ngang hàng.",
+    "category": "SYSTEM_CACHE",
+    "ecosystem": null,
+    "patterns": [
+      "%WINDIR%\\SoftwareDistribution\\DeliveryOptimization\\*"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 95,
+    "min_age_days": 0,
+    "recreate_command": null,
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.browser.chrome_cache",
+    "name": "Bộ nhớ đệm Google Chrome",
+    "description": "Tệp tin hình ảnh, script và web assets tải trước của trình duyệt Chrome.",
+    "category": "BROWSER",
+    "ecosystem": null,
+    "patterns": [
+      "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\Default\\Cache\\*",
+      "%LOCALAPPDATA%\\Google\\Chrome\\User Data\\Default\\Code Cache\\*"
+    ],
+    "exclusions": [],
+    "default_risk": "LOW_RISK",
+    "safety_score": 92,
+    "min_age_days": 0,
+    "recreate_command": "Chrome tự động tải lại khi truy cập website",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.browser.edge_cache",
+    "name": "Bộ nhớ đệm Microsoft Edge",
+    "description": "Tệp tin web cache và bộ đệm GPU của trình duyệt Microsoft Edge.",
+    "category": "BROWSER",
+    "ecosystem": null,
+    "patterns": [
+      "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Default\\Cache\\*",
+      "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Default\\Code Cache\\*"
+    ],
+    "exclusions": [],
+    "default_risk": "LOW_RISK",
+    "safety_score": 92,
+    "min_age_days": 0,
+    "recreate_command": "Edge tự động tải lại khi truy cập website",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.node_modules",
+    "name": "Gói phụ thuộc Node.js (node_modules)",
+    "description": "Thư viện JavaScript/TypeScript được cài đặt trong các dự án Node.js.",
+    "category": "DEPENDENCY_PACKAGES",
+    "ecosystem": "NODEJS",
+    "patterns": [
+      "**/node_modules"
+    ],
+    "exclusions": [
+      "**/.git/**"
+    ],
+    "default_risk": "LOW_RISK",
+    "safety_score": 85,
+    "min_age_days": 0,
+    "recreate_command": "npm install",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.next_cache",
+    "name": "Bộ đệm biên dịch Next.js (.next/cache)",
+    "description": "Cache biên dịch trang và webpack của framework Next.js.",
+    "category": "BUILD_CACHE",
+    "ecosystem": "NODEJS",
+    "patterns": [
+      "**/.next/cache"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 95,
+    "min_age_days": 0,
+    "recreate_command": "npx next build",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.python_pycache",
+    "name": "Mã nhị phân Python (__pycache__)",
+    "description": "Các tệp .pyc bytecode được tạo tự động khi chạy mã nguồn Python.",
+    "category": "BUILD_CACHE",
+    "ecosystem": "PYTHON",
+    "patterns": [
+      "**/__pycache__"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 98,
+    "min_age_days": 0,
+    "recreate_command": "Tự động biên dịch lại khi chạy",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.python_pytest_cache",
+    "name": "Bộ đệm kiểm thử Python (.pytest_cache)",
+    "description": "Dữ liệu trạng thái thực thi test của pytest framework.",
+    "category": "BUILD_CACHE",
+    "ecosystem": "PYTHON",
+    "patterns": [
+      "**/.pytest_cache"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 95,
+    "min_age_days": 0,
+    "recreate_command": "pytest",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.python_venv",
+    "name": "Môi trường ảo Python (.venv)",
+    "description": "Môi trường ảo độc lập chứa Python binary và thư viện riêng của dự án.",
+    "category": "DEV",
+    "ecosystem": "PYTHON",
+    "patterns": [
+      "**/.venv",
+      "**/venv"
+    ],
+    "exclusions": [],
+    "default_risk": "REVIEW_REQUIRED",
+    "safety_score": 55,
+    "min_age_days": 0,
+    "recreate_command": "python -m venv .venv && pip install -r requirements.txt",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.cargo_target",
+    "name": "Tệp nhị phân biên dịch Rust (target)",
+    "description": "Thư mục chứa các bản build nhị phân và artifact của Cargo trong dự án Rust.",
+    "category": "BUILD_CACHE",
+    "ecosystem": "RUST",
+    "patterns": [
+      "**/target"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 95,
+    "min_age_days": 0,
+    "recreate_command": "cargo build",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.dotnet_bin_obj",
+    "name": "Tệp biên dịch .NET (bin & obj)",
+    "description": "Thư mục chứa output biên dịch DLL/EXE và metadata trung gian của C#/F#.",
+    "category": "BUILD_CACHE",
+    "ecosystem": "DOTNET",
+    "patterns": [
+      "**/bin",
+      "**/obj"
+    ],
+    "exclusions": [],
+    "default_risk": "SAFE",
+    "safety_score": 95,
+    "min_age_days": 0,
+    "recreate_command": "dotnet build",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  },
+  {
+    "id": "rule.dev.vscode_storage",
+    "name": "Bộ đệm không gian làm việc VS Code",
+    "description": "Workspace storage và nhật ký trạng thái của Visual Studio Code.",
+    "category": "DEV",
+    "ecosystem": "IDE_CACHE",
+    "patterns": [
+      "%APPDATA%\\Code\\User\\workspaceStorage\\*"
+    ],
+    "exclusions": [],
+    "default_risk": "LOW_RISK",
+    "safety_score": 90,
+    "min_age_days": 7,
+    "recreate_command": "VS Code tự động khởi tạo khi mở thư mục",
+    "is_builtin": true,
+    "enabled": true,
+    "version": "1.0.0"
+  }
+]

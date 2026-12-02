@@ -1,0 +1,301 @@
+﻿{
+    "timestamp":  "2026-11-19T14:31:57.9023016+07:00",
+    "os_version":  "Microsoft Windows NT 10.0.26200.0",
+    "is_64bit":  true,
+    "items":  [
+                  {
+                      "scope":  "hkcu_run",
+                      "name":  "OneDrive",
+                      "command":  "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background",
+                      "exe_path":  "C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe",
+                      "file_exists":  true,
+                      "publisher":  "Microsoft Corporation",
+                      "approved_state":  "enabled",
+                      "approved_dword":  "0x00000002",
+                      "approved_hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hkcu_run",
+                      "name":  "UniKey",
+                      "command":  "C:\\Program Files\\UniKey\\UniKeyNT.exe",
+                      "exe_path":  "C:\\Program",
+                      "file_exists":  false,
+                      "publisher":  null,
+                      "approved_state":  "enabled",
+                      "approved_dword":  "0x00000002",
+                      "approved_hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hkcu_run",
+                      "name":  "Docker Desktop",
+                      "command":  "C:\\Users\\DELL\\AppData\\Local\\Programs\\DockerDesktop\\Docker Desktop.exe",
+                      "exe_path":  "C:\\Users\\DELL\\AppData\\Local\\Programs\\DockerDesktop\\Docker",
+                      "file_exists":  false,
+                      "publisher":  null,
+                      "approved_state":  "unknown",
+                      "approved_dword":  "0x00000001",
+                      "approved_hex":  "01 00 00 00 00 00 00 00 00 00 00 00",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hkcu_run",
+                      "name":  "Zalo",
+                      "command":  "\"C:\\Users\\DELL\\AppData\\Local\\Programs\\Zalo\\Zalo.exe\"",
+                      "exe_path":  "C:\\Users\\DELL\\AppData\\Local\\Programs\\Zalo\\Zalo.exe",
+                      "file_exists":  true,
+                      "publisher":  "VNG Corp.",
+                      "approved_state":  "enabled",
+                      "approved_dword":  "0x00000002",
+                      "approved_hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hkcu_run",
+                      "name":  "MicrosoftEdgeAutoLaunch_6B770857D9B81538FA9524CBB2D560C5",
+                      "command":  "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --no-startup-window --win-session-start",
+                      "exe_path":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                      "file_exists":  true,
+                      "publisher":  "Microsoft Corporation",
+                      "approved_state":  "enabled",
+                      "approved_dword":  "0x00000002",
+                      "approved_hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hklm_run",
+                      "name":  "SecurityHealth",
+                      "command":  "C:\\WINDOWS\\system32\\SecurityHealthSystray.exe",
+                      "exe_path":  "C:\\WINDOWS\\system32\\SecurityHealthSystray.exe",
+                      "file_exists":  true,
+                      "publisher":  "Microsoft Corporation",
+                      "approved_state":  "enabled",
+                      "approved_dword":  0,
+                      "approved_hex":  "default_no_key",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hklm_run",
+                      "name":  "WavesSvc",
+                      "command":  "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\wavesapo12de.inf_amd64_7705ab85ca3fc744\\WavesSvc64.exe\" -Jack",
+                      "exe_path":  "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\wavesapo12de.inf_amd64_7705ab85ca3fc744\\WavesSvc64.exe",
+                      "file_exists":  true,
+                      "publisher":  "Waves Audio Ltd.",
+                      "approved_state":  "enabled",
+                      "approved_dword":  0,
+                      "approved_hex":  "default_no_key",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hklm_run",
+                      "name":  "RtkAudUService",
+                      "command":  "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_d4e2f40b8460b254\\RtkAudUService64.exe\" -background",
+                      "exe_path":  "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_d4e2f40b8460b254\\RtkAudUService64.exe",
+                      "file_exists":  true,
+                      "publisher":  "Realtek Semiconductor",
+                      "approved_state":  "enabled",
+                      "approved_dword":  0,
+                      "approved_hex":  "default_no_key",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hklm_run32",
+                      "name":  "DocAction_65JU",
+                      "command":  "\"C:\\Program Files (x86)\\Plustek\\Plustek SmartOffice PS406U\\DocuAction.exe\"",
+                      "exe_path":  "C:\\Program Files (x86)\\Plustek\\Plustek SmartOffice PS406U\\DocuAction.exe",
+                      "file_exists":  true,
+                      "publisher":  "",
+                      "approved_state":  "enabled",
+                      "approved_dword":  0,
+                      "approved_hex":  "default_no_key",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "hklm_run32",
+                      "name":  "Dupkey_65JU",
+                      "command":  "\"C:\\Program Files (x86)\\Plustek\\Plustek SmartOffice PS406U\\DupKey.exe\"",
+                      "exe_path":  "C:\\Program Files (x86)\\Plustek\\Plustek SmartOffice PS406U\\DupKey.exe",
+                      "file_exists":  true,
+                      "publisher":  " ",
+                      "approved_state":  "enabled",
+                      "approved_dword":  0,
+                      "approved_hex":  "default_no_key",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "folder_user",
+                      "name":  "9router.vbs",
+                      "command":  "C:\\Users\\DELL\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\9router.vbs",
+                      "exe_path":  "C:\\Users\\DELL\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\9router.vbs",
+                      "file_exists":  true,
+                      "publisher":  null,
+                      "approved_state":  "enabled",
+                      "approved_dword":  0,
+                      "approved_hex":  "default_no_key",
+                      "disabled_timestamp":  null
+                  },
+                  {
+                      "scope":  "folder_user",
+                      "name":  "Send to OneNote.lnk",
+                      "command":  "C:\\Users\\DELL\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\Send to OneNote.lnk",
+                      "exe_path":  "C:\\Users\\DELL\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\Send to OneNote.lnk",
+                      "file_exists":  true,
+                      "publisher":  null,
+                      "approved_state":  "enabled",
+                      "approved_dword":  "0x00000002",
+                      "approved_hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                      "disabled_timestamp":  null
+                  }
+              ],
+    "approved_keys":  {
+                          "hklm_folder":  {
+
+                                          },
+                          "hklm_run":  {
+                                           "SecurityHealth":  {
+                                                                  "hex":  "04 00 00 00 00 00 00 00 00 00 00 00",
+                                                                  "dword":  "0x00000004",
+                                                                  "filetime":  null,
+                                                                  "state":  "unknown"
+                                                              },
+                                           "WavesSvc":  {
+                                                            "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                            "dword":  "0x00000002",
+                                                            "filetime":  null,
+                                                            "state":  "enabled"
+                                                        },
+                                           "RtkAudUService":  {
+                                                                  "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                                  "dword":  "0x00000002",
+                                                                  "filetime":  null,
+                                                                  "state":  "enabled"
+                                                              }
+                                       },
+                          "hkcu_run":  {
+                                           "Docker Desktop":  {
+                                                                  "hex":  "01 00 00 00 00 00 00 00 00 00 00 00",
+                                                                  "dword":  "0x00000001",
+                                                                  "filetime":  null,
+                                                                  "state":  "unknown"
+                                                              },
+                                           "Windscribe":  {
+                                                              "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                              "dword":  "0x00000002",
+                                                              "filetime":  null,
+                                                              "state":  "enabled"
+                                                          },
+                                           "OneDrive":  {
+                                                            "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                            "dword":  "0x00000002",
+                                                            "filetime":  null,
+                                                            "state":  "enabled"
+                                                        },
+                                           "UniKey":  {
+                                                          "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                          "dword":  "0x00000002",
+                                                          "filetime":  null,
+                                                          "state":  "enabled"
+                                                      },
+                                           "MicrosoftEdgeAutoLaunch_6B770857D9B81538FA9524CBB2D560C5":  {
+                                                                                                            "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                                                                            "dword":  "0x00000002",
+                                                                                                            "filetime":  null,
+                                                                                                            "state":  "enabled"
+                                                                                                        },
+                                           "Zalo":  {
+                                                        "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                        "dword":  "0x00000002",
+                                                        "filetime":  null,
+                                                        "state":  "enabled"
+                                                    }
+                                       },
+                          "hklm_run32":  {
+                                             "DocAction_65JU":  {
+                                                                    "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                                    "dword":  "0x00000002",
+                                                                    "filetime":  null,
+                                                                    "state":  "enabled"
+                                                                },
+                                             "Dupkey_65JU":  {
+                                                                 "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                                 "dword":  "0x00000002",
+                                                                 "filetime":  null,
+                                                                 "state":  "enabled"
+                                                             }
+                                         },
+                          "hkcu_folder":  {
+                                              "Send to OneNote.lnk":  {
+                                                                          "hex":  "02 00 00 00 00 00 00 00 00 00 00 00",
+                                                                          "dword":  "0x00000002",
+                                                                          "filetime":  null,
+                                                                          "state":  "enabled"
+                                                                      }
+                                          },
+                          "hkcu_run32":  {
+
+                                         }
+                      },
+    "services_summary":  {
+                             "total":  295,
+                             "running":  141,
+                             "stopped":  154,
+                             "sample_first_5":  [
+                                                    {
+                                                        "status":  "Stopped",
+                                                        "name":  "AarSvc_6dd3ab5",
+                                                        "display_name":  "Agent Activation Runtime_6dd3ab5"
+                                                    },
+                                                    {
+                                                        "status":  "Stopped",
+                                                        "name":  "ADPSvc",
+                                                        "display_name":  "Aggregated Data Platform Service"
+                                                    },
+                                                    {
+                                                        "status":  "Stopped",
+                                                        "name":  "ALG",
+                                                        "display_name":  "Application Layer Gateway Service"
+                                                    },
+                                                    {
+                                                        "status":  "Stopped",
+                                                        "name":  "AppIDSvc",
+                                                        "display_name":  "Application Identity"
+                                                    },
+                                                    {
+                                                        "status":  "Running",
+                                                        "name":  "Appinfo",
+                                                        "display_name":  "Application Information"
+                                                    }
+                                                ]
+                         },
+    "tasks_summary":  {
+                          "total_tasks":  402,
+                          "sample_first_5":  [
+                                                 {
+                                                     "status":  "Ready",
+                                                     "next_run":  "11/20/2026 11:48:32 AM",
+                                                     "task_name":  "\\OneDrive Per-Machine Standalone Update Task"
+                                                 },
+                                                 {
+                                                     "status":  "Ready",
+                                                     "next_run":  "11/20/2026 11:10:09 AM",
+                                                     "task_name":  "\\OneDrive Reporting Task-S-1-5-21-4256513360-2255968297-3989974629-1001"
+                                                 },
+                                                 {
+                                                     "status":  "Ready",
+                                                     "next_run":  "N/A",
+                                                     "task_name":  "\\OneDrive Startup Task-S-1-5-21-4256513360-2255968297-3989974629-1001"
+                                                 },
+                                                 {
+                                                     "status":  "Ready",
+                                                     "next_run":  "N/A",
+                                                     "task_name":  "\\OpenClaw Gateway"
+                                                 },
+                                                 {
+                                                     "status":  "Ready",
+                                                     "next_run":  "11/19/2026 4:31:48 PM",
+                                                     "task_name":  "\\Opera scheduled assistant Autoupdate 1768025517"
+                                                 }
+                                             ]
+                      }
+}

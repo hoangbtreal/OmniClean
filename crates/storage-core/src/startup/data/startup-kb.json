@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-19T00:00:00Z",
+  "items": [
+    {
+      "pattern": "securityhealthsystray.exe",
+      "match_type": "exact_filename",
+      "recommendation": "keep",
+      "reason": "Ứng dụng bảo mật Windows Security Tray",
+      "risk": "Mất biểu tượng cảnh báo an toàn và bảo vệ hệ thống thời gian thực"
+    },
+    {
+      "pattern": "securityhealth",
+      "match_type": "contains_name",
+      "recommendation": "keep",
+      "reason": "Dịch vụ/Ứng dụng bảo mật Windows Security",
+      "risk": "Mất cảnh báo an toàn và bảo vệ hệ thống thời gian thực"
+    },
+    {
+      "pattern": "ctfmon.exe",
+      "match_type": "exact_filename",
+      "recommendation": "keep",
+      "reason": "Hạ tầng xử lý bộ gõ và nhập liệu chữ viết Windows",
+      "risk": "Lỗi chuyển đổi ngôn ngữ bàn phím và bộ gõ tích hợp"
+    },
+    {
+      "pattern": "rtkauduservice64.exe",
+      "match_type": "exact_filename",
+      "recommendation": "keep",
+      "reason": "Dịch vụ điều khiển jack cắm và âm thanh Realtek HD Audio",
+      "risk": "Có thể không nhận diện cắm tai nghe hoặc mất tinh chỉnh âm thanh"
+    },
+    {
+      "pattern": "rtkauduservice.exe",
+      "match_type": "exact_filename",
+      "recommendation": "keep",
+      "reason": "Dịch vụ âm thanh Realtek Audio",
+      "risk": "Có thể ảnh hưởng đến thiết lập đầu ra âm thanh"
+    },
+    {
+      "pattern": "spotify.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Trình phát nhạc Spotify",
+      "risk": "Không tự mở khi đăng nhập; mở thủ công khi muốn nghe nhạc"
+    },
+    {
+      "pattern": "discord.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Ứng dụng nhắn tin và đàm thoại Discord",
+      "risk": "Không nhận thông báo ngay khi bật máy; cần mở thủ công"
+    },
+    {
+      "pattern": "steam.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Nền tảng trò chơi Steam",
+      "risk": "Không tự tải cập nhật game ngầm lúc khởi động máy"
+    },
+    {
+      "pattern": "epicgameslauncher.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Cổng khởi chạy trò chơi Epic Games Launcher",
+      "risk": "Không tự cập nhật game khi bật máy"
+    },
+    {
+      "pattern": "zalo.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Ứng dụng nhắn tin Zalo",
+      "risk": "Không nhận tin nhắn ngay sau khi khởi động máy cho tới khi mở app"
+    },
+    {
+      "pattern": "viber.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Ứng dụng nhắn tin Viber",
+      "risk": "Không nhận cuộc gọi hoặc thông báo cho đến khi người dùng khởi chạy"
+    },
+    {
+      "pattern": "slack.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Ứng dụng làm việc cộng tác Slack",
+      "risk": "Tin nhắn đến không hiển thị thông báo popup cho tới khi bật ứng dụng"
+    },
+    {
+      "pattern": "msedge.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Tiến trình khởi động trước của Microsoft Edge",
+      "risk": "Lần đầu mở Edge có thể chậm hơn khoảng 0.5 - 1 giây"
+    },
+    {
+      "pattern": "onedrive.exe",
+      "match_type": "exact_filename",
+      "recommendation": "tradeoff",
+      "reason": "Đồng bộ tệp đám mây Microsoft OneDrive",
+      "risk": "Các tệp mới trên máy sẽ không được sao lưu tự động lên mây cho đến khi mở OneDrive"
+    },
+    {
+      "pattern": "dropbox.exe",
+      "match_type": "exact_filename",
+      "recommendation": "tradeoff",
+      "reason": "Đồng bộ tệp đám mây Dropbox",
+      "risk": "Dữ liệu đám mây không được cập nhật ngay lập tức"
+    },
+    {
+      "pattern": "unikeynt.exe",
+      "match_type": "exact_filename",
+      "recommendation": "tradeoff",
+      "reason": "Bộ gõ tiếng Việt UniKey",
+      "risk": "Không gõ được tiếng Việt ngay khi bật máy, cần bấm mở thủ công"
+    },
+    {
+      "pattern": "unikey.exe",
+      "match_type": "exact_filename",
+      "recommendation": "tradeoff",
+      "reason": "Bộ gõ tiếng Việt UniKey",
+      "risk": "Không gõ được tiếng Việt ngay khi bật máy, cần bấm mở thủ công"
+    },
+    {
+      "pattern": "wavessvc64.exe",
+      "match_type": "exact_filename",
+      "recommendation": "tradeoff",
+      "reason": "Tiện ích tối ưu hóa âm thanh Waves MaxxAudio",
+      "risk": "Có thể mất bộ lọc hiệu ứng âm thanh nâng cao qua loa ngoài"
+    },
+    {
+      "pattern": "ms-teams.exe",
+      "match_type": "exact_filename",
+      "recommendation": "safe",
+      "reason": "Ứng dụng hội họp Microsoft Teams",
+      "risk": "Không nhận thông báo cuộc họp trực tiếp lúc mới đăng nhập"
+    }
+  ]
+}

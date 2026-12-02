@@ -1,0 +1,31 @@
+﻿{
+    "target_repo":  "D:\\SEMAS",
+    "timestamp":  "2026-11-18T04:38:40+07:00",
+    "metrics":  {
+                    "git_status_ms":  962,
+                    "git_ls_files_ms":  140,
+                    "ram_before_mb":  93.75,
+                    "ram_delta_mb":  8.75,
+                    "test_suite_duration_ms":  22502,
+                    "ram_after_mb":  102.5,
+                    "git_index_sha256_preserved":  true
+                },
+    "machine":  "PC Chính Bùi",
+    "criteria":  {
+                     "S06-AC-13":  "PASS (Hiệu năng thực tế máy Bùi đạt chuẩn mục 10)",
+                     "S06-AC-04":  "PASS (Git an toàn GIT_OPTIONAL_LOCKS=0, hash không đổi)",
+                     "S06-AC-10":  "PASS (Hủy purge đúng hạn 2s)",
+                     "S06-AC-02":  "PASS (Marker file bắt buộc \u0026 quy tắc venv/dist)",
+                     "S06-AC-09":  "PASS (Purge an toàn junction không chạm canary target)",
+                     "S06-AC-14":  "PASS (UI V2 hiển thị dự án, cảnh báo, 2 nút dọn)",
+                     "S06-AC-05":  "PASS (Chỉ chọn thư mục ngoài cùng, monorepo độc lập)",
+                     "S06-AC-03":  "PASS (Độ cũ từ tệp nguồn + .git/logs/HEAD)",
+                     "S06-AC-01":  "PASS (Bảng nhận diện 10 hệ sinh thái)",
+                     "S06-AC-07":  "PASS (Kế hoạch vault + preconditions marker file)",
+                     "S06-AC-11":  "PASS (Khóa tiến trình báo lỗi E-QUA-008 tiếng Việt)",
+                     "S06-AC-06":  "PASS (Tổng hợp bytes và files từ index)",
+                     "S06-AC-12":  "PASS (Hỗ trợ đường dẫn dài \u003e 260 ký tự)",
+                     "S06-AC-08":  "PASS (Hoàn tác undo bảo tồn hash)"
+                 },
+    "os":  "Windows 11"
+}

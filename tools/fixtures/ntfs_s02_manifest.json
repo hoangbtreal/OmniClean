@@ -1,0 +1,12 @@
+{
+  "fixture": "ntfs_s02",
+  "expected_dirs": 7,
+  "expected_entry_rows": 8,
+  "expected_physical_files": 7,
+  "expected_hardlink_secondary": 1,
+  "expected_total_bytes": 8696,
+  "expected_reparse_dirs": 1,
+  "expected_hidden_files": 1,
+  "expected_system_files": 1,
+  "long_path_min_len": 261
+}

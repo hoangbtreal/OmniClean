@@ -1,0 +1,46 @@
+﻿{
+  "timestamp": "2026-11-18T08:44:58.0948015+07:00",
+  "wsl_installed": true,
+  "wsl_version": "2.7.13.0",
+  "kernel_version": "6.18.33.2-2",
+  "wsl_output_encoding": "UTF-16LE",
+  "lxss_registry_found": true,
+  "distros": [
+    {
+      "guid": "{6f1040e8-1ae4-4dc5-88e1-a9287cfeb6b2}",
+      "name": "Ubuntu",
+      "version": 2,
+      "base_path": "C:\\Users\\DELL\\AppData\\Local\\wsl\\{6f1040e8-1ae4-4dc5-88e1-a9287cfeb6b2}",
+      "vhdx_path": "C:\\Users\\DELL\\AppData\\Local\\wsl\\{6f1040e8-1ae4-4dc5-88e1-a9287cfeb6b2}\\ext4.vhdx",
+      "vhdx_exists": true,
+      "vhdx_bytes": 29178724352,
+      "vhdx_gb": 27.175,
+      "is_sparse": false,
+      "is_docker": false,
+      "can_compact": true
+    },
+    {
+      "guid": "{9974e484-9322-4166-b739-7d54e04b9e4e}",
+      "name": "docker-desktop",
+      "version": 2,
+      "base_path": "D:\\n8n-data\\DockerDesktopWSL\\main",
+      "vhdx_path": "D:\\n8n-data\\DockerDesktopWSL\\main\\ext4.vhdx",
+      "vhdx_exists": true,
+      "vhdx_bytes": 100663296,
+      "vhdx_gb": 0.094,
+      "is_sparse": true,
+      "is_docker": true,
+      "can_compact": false,
+      "blocked_reason": "Đĩa của Docker Desktop (được Docker quản lý riêng)"
+    }
+  ],
+  "wsl_config": {
+    "path": "C:\\Users\\DELL\\.wslconfig",
+    "exists": true,
+    "content": "[wsl2]\n[experimental]\nsparseVhd=true\n"
+  },
+  "diskpart": {
+    "requires_elevation": true,
+    "elevation_verified": true
+  }
+}
